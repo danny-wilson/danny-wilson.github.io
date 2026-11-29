@@ -4,40 +4,6 @@
 
 <table><tr><td>
 
-<img id="Jacob Armstrong" align="right" src="https://users.ox.ac.uk/~sjoh1120/files/mugshots/Jacob-Armstrong.png">
-<h3>Jacob Armstrong</h3>
-<p>Jacob is a Data Scientist and originally joined the group in August 2018. He is now a member of the Health Data Sciences Doctoral Training Centre at the Big Data Institute, pursuing his doctorate. He previously worked as the lead data developer at a financial analytics company in London, and before this completed his undergraduate degree in Mathematics at the University of Oxford.</p>
-
-<p>He has developed a record linkage system between health records maintained by Public Health England and UK Biobank. Utilising this will help study the genetic basis of infection risk from both a human and microbial perspective.</p>
-
-<p>When not exploring datasets he can usually be found in the local judo or jiu-jitsu club. He plays the guitar on his nights off.</p>
-
-<img src="emails/emailjacobarmstrong.png" height="20">
-
-</td></tr><tr><td>
-
-<img id="David Shaw" align="right" src="https://users.ox.ac.uk/~sjoh1120/files/mugshots/David-Shaw.png">
-<h3>David Shaw</h3>
-<p>David is studying for a <i>D.Phil.</i> at the Big Data Institute, Nuffield Department of Population Health, with
-Angela Brueggemann and Daniel Wilson. He is clinically trained as an anaesthetist and deferred his studies in 2020 to
-serve on the front line in Ireland during the COVID-19 pandemic.</p>
-
-<p>The focus of David's studies is microbial genomics, in particular traits of biomedical importance in streptococci.</p>
-
-<img src="emails/emaildavidshaw.png" height="20">
-
-</td></tr><tr><td>
-
-<img id="Pramod Errolla" align="right" src="https://users.ox.ac.uk/~sjoh1120/files/mugshots/Pramod-Errolla.jpg">
-<h3>Pramod Errolla</h3>
-<p>Pramod joined the group as a Bioinformatician in May 2022, based at the Big Data Institute, Nuffield Department of Population Health, Oxford.</p>
-
-<p>After receiving an MSc in Applied Bioinformatics from Cranfield University, he worked for General Bioinformatics Ltd as a Bioinformatics Consultant. He followed this up with a Bioinformatician position at the Leeds Cancer Centre (LTHT - NHS Trust). Pramod is interested in genome-wide association studies and RNAseq-based studies of differential gene expression in bacterial pathogens.</p>
-
-<img src="emails/emailpramoderrolla.png" height="20">
-
-</td></tr><tr><td>
-
 <img id="Helen Fryer" align="right" src="https://users.ox.ac.uk/~sjoh1120/files/mugshots/Helen-Fryer.jpg">
 <h3>Dr Helen Fryer</h3>
 <p>Helen is a senior postdoctoral scientist who joined the group in 2022. Her work focuses on the design and application of statistical genetics methodology to investigate how host-pathogen genetic interactions shape the development of disease.</p>
@@ -87,6 +53,34 @@ serve on the front line in Ireland during the COVID-19 pandemic.</p>
 </td></tr></table> <!-- Current members -->
 
 <h2>Former members</h2>
+
+<img id="Jacob Armstrong" align="right" src="https://users.ox.ac.uk/~sjoh1120/files/mugshots/Jacob-Armstrong.png">
+<h3>Jacob Armstrong</h3>
+<p>Jacob is a former Data Scientist and originally joined the group in August 2018. He became a member of the Health Data Sciences Doctoral Training Centre at the Big Data Institute, pursuing his doctorate. He had previously worked as the lead data developer at a financial analytics company in London, and before this completed his undergraduate degree in Mathematics at the University of Oxford.</p>
+
+<p>He developed a record linkage system between health records maintained by Public Health England and UK Biobank. Utilising this has helped study the genetic basis of infection risk from both a human and microbial perspective.</p>
+
+<p>When not exploring datasets he can usually be found in the local judo or jiu-jitsu club. He plays the guitar on his nights off.</p>
+
+</td></tr><tr><td>
+
+<img id="David Shaw" align="right" src="https://users.ox.ac.uk/~sjoh1120/files/mugshots/David-Shaw.png">
+<h3>David Shaw</h3>
+<p>David studied for a <i>D.Phil.</i> at the Big Data Institute, Nuffield Department of Population Health, with
+Angela Brueggemann and Daniel Wilson. He is clinically trained as an anaesthetist and deferred his studies in 2020 to
+serve on the front line in Ireland during the COVID-19 pandemic.</p>
+
+<p>The focus of David's studies was microbial genomics, in particular traits of biomedical importance in streptococci.</p>
+
+</td></tr><tr><td>
+
+<img id="Pramod Errolla" align="right" src="https://users.ox.ac.uk/~sjoh1120/files/mugshots/Pramod-Errolla.jpg">
+<h3>Pramod Errolla</h3>
+<p>Pramod joined the group as a Bioinformatician in May 2022, based at the Big Data Institute, Nuffield Department of Population Health, Oxford.</p>
+
+<p>After receiving an MSc in Applied Bioinformatics from Cranfield University, he worked for General Bioinformatics Ltd as a Bioinformatics Consultant. He followed this up with a Bioinformatician position at the Leeds Cancer Centre (LTHT - NHS Trust). Pramod is interested in genome-wide association studies and RNAseq-based studies of differential gene expression in bacterial pathogens.</p>
+
+</td></tr><tr><td>
 
 <table><tr><td>
 
